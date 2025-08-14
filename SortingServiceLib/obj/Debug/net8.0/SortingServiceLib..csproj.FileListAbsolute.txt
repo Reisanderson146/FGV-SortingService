@@ -1,0 +1,11 @@
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\bin\Debug\net8.0\SortingServiceLib..deps.json
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\bin\Debug\net8.0\SortingServiceLib..dll
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\bin\Debug\net8.0\SortingServiceLib..pdb
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\obj\Debug\net8.0\SortingServiceLib..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\obj\Debug\net8.0\SortingServiceLib..AssemblyInfoInputs.cache
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\obj\Debug\net8.0\SortingServiceLib..AssemblyInfo.cs
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\obj\Debug\net8.0\SortingServiceLib..csproj.CoreCompileInputs.cache
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\obj\Debug\net8.0\SortingServiceLib..dll
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\obj\Debug\net8.0\refint\SortingServiceLib..dll
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\obj\Debug\net8.0\SortingServiceLib..pdb
+C:\Users\ander\Desktop\FGV Console\SortingServiceLib\SortingServiceLib\obj\Debug\net8.0\ref\SortingServiceLib..dll
